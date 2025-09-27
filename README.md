@@ -1,6 +1,7 @@
-# Replication Files for Idrobo, Kronick, and Rodriguez (World Development)
+# Replication Files for *On Unfounded Claims of Electoral Fraud*  
+(Idrobo, Kronick, and Rodriguez – World Development)
 
-This repository contains replication materials for the paper by Nicolás Idrobo, Dorothy Kronick, and Francisco Rodríguez in *World Development*.  
+This repository contains replication materials for the paper *On Unfounded Claims of Electoral Fraud* by Nicolás Idrobo, Dorothy Kronick, and Francisco Rodríguez in *World Development*.  
 
 ## Contents
 - **Code.do** – Stata do-file with the replication code.  

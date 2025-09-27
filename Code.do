@@ -1,3 +1,14 @@
+/***************************************************************************
+* Replication Do-file
+* Paper:   "On Unfounded Claims of Electoral Fraud"
+* Journal: World Development
+* Authors: Nicolás Idrobo, Dorothy Kronick, and Francisco Rodríguez
+* September 2025
+* 
+* This do-file reproduces the figures and results presented in the paper.
+* Please ensure that "Data.dta" is in the same directory before running.
+***************************************************************************/
+
 clear
 clear all
 clear matrix
